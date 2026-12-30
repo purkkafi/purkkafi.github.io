@@ -86,6 +86,11 @@ hr {
 	margin: 3em auto;
 }
 
+h2 { font-size: 1.6em; }
+h3 { font-size: 1.4em; }
+h4 { font-size: 1.2em; letter-spacing: 0.1em; }
+h5 { font-size: 1.2em; letter-spacing: 0.1em; font-weight: lighter; }
+
 h2.category {
     text-align: center;
     margin: 2em 0 2em 0;

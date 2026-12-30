@@ -7,6 +7,14 @@
         <atom:link href="https://purkka.fi/rss.xml" rel="self" type="application/rss+xml" />
         
     <item>
+        <title>Blog: What I Watched In 2026</title>
+        <description>could it be... a movie? or even movies?</description>
+        <link>https://purkka.fi/blogi/watchedin2026/</link>
+        <guid>https://purkka.fi/blogi/watchedin2026/</guid>
+        <pubDate>Wed, 30 Dec 2026 21:17:57 +0000</pubDate>
+    </item>
+    
+    <item>
         <title>FVN Review: Secrets of the Path</title>
         <description>the real secrets of the path were my friends who kind of suck</description>
         <link>https://purkka.fi/fvn_recs.html#secrets-of-the-path</link>
@@ -156,14 +164,6 @@
         <link>https://purkka.fi/fvn_recs.html#how-it-goes</link>
         <guid>https://purkka.fi/fvn_recs.html#how-it-goes</guid>
         <pubDate>Sun, 01 Dec 2024 17:12:47 +0000</pubDate>
-    </item>
-    
-    <item>
-        <title>FVN Review: CANIDAE</title>
-        <description>they really became the canidae...</description>
-        <link>https://purkka.fi/fvn_recs.html#canidae</link>
-        <guid>https://purkka.fi/fvn_recs.html#canidae</guid>
-        <pubDate>Mon, 18 Nov 2024 17:52:24 +0000</pubDate>
     </item>
     
     </channel>

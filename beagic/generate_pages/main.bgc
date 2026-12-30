@@ -22,6 +22,10 @@ Otsikot. "otsikko" on sivun artikkelin/tms sisällön otsikko, "väliotsikko" se
 \define{\kategoria}{1}{\raw{<h2 class="category">\1</h2>}}
 \define{\väliotsikko}{1}{\raw{<h3>\1</h3>}}
 
+\define{\otsikko2}{1}{\raw{<h3>\1</h3>}}
+\define{\otsikko3}{1}{\raw{<h4>\1</h4>}}
+\define{\otsikko4}{1}{\raw{<h5>\1</h5>}}
+
 
 
 Tauko viivalla.
@@ -121,6 +125,12 @@ Lista ilman numeroita.
 Listan kohta.
 
 \define{\kohta}{1}{\raw{<li>\1</li>}}
+
+\define{\kohta2}{1}{\raw{<li>}
+
+\1
+
+\raw{</li>}}}
 
 
 Proosateksti.
